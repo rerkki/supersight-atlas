@@ -1,0 +1,8 @@
+{
+  "name": "supersight-atlas",
+  "version": "1.0.0",
+  "private": true,
+  "engines": { "node": "24.x" },
+  "scripts": { "start": "node collector.cjs" },
+  "dependencies": { "mongodb": "^7.0.0" }
+}
