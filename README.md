@@ -23,6 +23,10 @@ Paikallinen jatkuva ajo käynnistyy komennolla `node --env-file=.env collector.c
 
 Herokussa lisää asetukset **Config Vars** -kohtaan ja käynnistä yksi `worker`. Paketissa on valmiina Procfile. Atlasin verkkopääsyn pitää sallia juuri ajopaikan ulospäin näkyvä osoite. Paikallisen koneen IP-sääntö koskee vain paikallista ajoa.
 
+Worker-noodin käynnistäminen terminaalissa: `Heroku scale worker=1 web=0`
+
 ## Visualisointi
 
 Tarkista ensimmäinen dokumentti Atlasin Data Explorerissa kokoelmasta `supersight.occupancy` tai valitsemastasi tietokannasta ja kokoelmasta. Valitse Atlas Chartsissa kokoelma tietolähteeksi ja tee viivakaavio. Käytä X-akselilla päivämääräkenttää `requestedAt` (ryhmittely tarvittaessa tunneittain) ja Y-akselilla numeerista `occupancy`-kenttää (keskiarvo). Jos kokoelmassa on useita alueita, suodata `areaId`:n mukaan tai käytä sitä sarjojen erotteluun. Arvo 0 tarkoittaa onnistunutta mittausta.
+
+Myös päivittäinen koontidata on käytettävissä visualisointiin.
