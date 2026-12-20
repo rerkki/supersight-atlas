@@ -5,7 +5,7 @@ Kerää yhden SuperSight-alueen henkilömäärän REST-rajapinnasta. Aseta sen a
 ## Atlas ja paikallinen kokeilu
 
 1. Luo Atlasissa tietokantakäyttäjä, jolla on luku- ja kirjoitusoikeus valittuun tietokantaan. Lisää kerääjän ulospäin näkyvä IP Atlas-projektin IP Access List -listaan.
-2. Kopioi Atlasista yhteysmerkkijono kohdasta **Connect → Drivers**. Täytä oikea tietokantakäyttäjä ja salasana. URL-koodaa salasanan erikoismerkit yhteysmerkkijonossa.
+2. Kopioi Atlasista yhteysmerkkijono (URI) kohdasta **Connect → Drivers**. Täytä oikea tietokantakäyttäjä ja salasana. URL-koodaa salasanan erikoismerkit yhteysmerkkijonossa.
 3. Pura paketti ja aja Windowsin komentokehotteessa projektikansiossa seuraavat komennot. Käytä Node.js 24:ää.
 
 ```cmd
@@ -15,7 +15,7 @@ notepad .env
 node --env-file=.env collector.cjs --once
 ```
 
-Täytä kolme SuperSight-asetusta sekä `MONGODB_URI`. Käytä eri ryhmille erillisiä tietokantoja ja tietokantakäyttäjiä, jos ryhmien pitää nähdä vain omat mittauksensa. Pidä täytetty `.env` paikallisena.
+Täytä kolme SuperSight-asetusta (ORG_ID, AREA_ID ja API KEY) sekä `MONGODB_URI`. ORG_ID ja AREA_ID löytyvät SuperSight-portaalista organisaation ja alueen (Area) URL-osoitteista. Käytä eri ryhmille erillisiä tietokantoja ja tietokantakäyttäjiä, jos ryhmien pitää nähdä vain omat mittauksensa. Pidä täytetty `.env` paikallisena.
 
 ## Jatkuva ajo
 
