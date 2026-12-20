@@ -2,7 +2,26 @@
   "name": "supersight-atlas",
   "version": "1.0.0",
   "private": true,
-  "engines": { "node": "24.x" },
-  "scripts": { "start": "node collector.cjs" },
-  "dependencies": { "mongodb": "^7.0.0" }
+  "description": "Kerää yhden SuperSight-alueen henkilömäärän REST-rajapinnasta. Aseta sen alueen UUID, johon puhelimen mittaus on liitetty. Jos samaan alueeseen kuuluu useampi laite, arvo kuvaa koko aluetta. Mittaus on hakua edeltäneen kokonaisen minuutin keskiarvo.",
+  "homepage": "https://github.com/rerkki/supersight-atlas#readme",
+  "bugs": {
+    "url": "https://github.com/rerkki/supersight-atlas/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rerkki/supersight-atlas.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "start": "node collector.cjs"
+  },
+  "dependencies": {
+    "mongodb": "^7.10.1"
+  },
+  "engines": {
+    "node": "24.x"
+  }
 }
